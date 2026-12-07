@@ -1,0 +1,8 @@
+All 240 nonconstant ternary slope patterns in dimension 3 passed.
+80 rational full-rank designs in dimensions 2 through 9 passed.
+Balanced extreme groups, d=2: attained constructed risk ratio 3/2.
+Balanced extreme groups, d=4: attained constructed risk ratio 2.
+Balanced extreme groups, d=6: attained constructed risk ratio 5/2.
+Balanced extreme groups, d=8: attained constructed risk ratio 3.
+Exact deletion with a zero residual and exact deletion of a zero design row passed.
+All seven leave-one-out identities on a rank-two design passed.
